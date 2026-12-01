@@ -1,0 +1,28 @@
+# Build artifacts & caches
+build_zig/
+*.o
+*.obj
+*.d
+*.exe
+*.dll
+*.dll.a
+*.lib
+*.pdb
+*.tmp
+*.log
+__pycache__/
+*.pyc
+
+# Release archives (upload via GitHub Releases, do not commit binaries)
+releases/*.zip
+
+# Copyrighted retail game files (NEVER commit)
+*.DAT
+*.dat
+*.bin
+*.mid
+*.ogg
+*.wav
+SKSAVE*
+logfile1.txt
+menu-frame.ppm
