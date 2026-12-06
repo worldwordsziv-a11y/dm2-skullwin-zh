@@ -4,6 +4,9 @@
 [![Target](https://img.shields.io/badge/Engine-SKULLWIN%20V5%20(PC--DOS)-8A2BE2)](#技术架构)
 [![Translation](https://img.shields.io/badge/Translation-100%25%20%E9%9B%B6%E6%9C%BA%E7%BF%BB%E7%B2%BE%E8%AF%91-2EA44F)](#汉化特色)
 [![Font](https://img.shields.io/badge/Font-Fusion%20Pixel%2012px%20(OFL%201.1)-orange)](OFL-Fusion-Pixel.txt)
+[![MadeBy](https://img.shields.io/badge/Made%20By-Gemini%20(Neon)%20%E2%86%92%20GPT%20(Sol)-74AA9C)](#致谢与许可)
+
+> **制作说明**：本项目由 **Gemini (Neon)** 指挥 **GPT (Sol)** 制作。
 
 本项目为经典地下城探索 RPG **《地下城主2：骷髅堡传奇》（Dungeon Master II: The Legend of Skullkeep）** Windows 开源移植版 **[SKULLWIN (gbsphenx/skproject)](https://github.com/gbsphenx/skproject)** 的完整简体中文汉化补丁与源码工程。
 
@@ -106,6 +109,6 @@ dm2-skullwin-zh/
 - **原版游戏**：*Dungeon Master II: The Legend of Skullkeep* © 1993–1995 FTL Games / Software Heaven, Inc. / Interplay Productions。
 - **Windows 移植版上游**：[gbsphenx/skproject](https://github.com/gbsphenx/skproject)（Sphenx、Kentaro、Bit）。
 - **像素中文字库**：[TakWolf/fusion-pixel-font](https://github.com/TakWolf/fusion-pixel-font)（Fusion Pixel 12px，SIL Open Font License 1.1）。
-- **汉化制作**：[@worldwordsziv-a11y](https://github.com/worldwordsziv-a11y)
+- **汉化制作**：[@worldwordsziv-a11y](https://github.com/worldwordsziv-a11y)（由 **Gemini (Neon)** 指挥 **GPT (Sol)** 制作）
 
 详细第三方许可见 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)。
